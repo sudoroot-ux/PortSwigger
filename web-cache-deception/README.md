@@ -1,6 +1,6 @@
 # Web cache deception
 
-Case studies on confidentiality and trust boundaries in HTTP caching. Reports focus on evidence interpretation, cache policy, application routing, and defensive engineering.
+Offensive web security case studies on confidentiality and trust boundaries in HTTP caching. Reports focus on evidence interpretation, cache policy, application routing, and defensive engineering.
 
 | Lab | Status | Report |
 |---|---|---|
