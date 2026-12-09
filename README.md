@@ -12,6 +12,8 @@ An offensive web security and application security training portfolio built arou
 
 **Documented labs:** 1 · **Verified solved:** 1
 
+[Download the illustrated PDF case study](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/report.pdf).
+
 ## Offensive security focus
 
 - Web application vulnerability analysis and security trust boundaries.
