@@ -12,7 +12,7 @@ An offensive web security and application security training portfolio built arou
 
 **Documented labs:** 1 · **Verified solved:** 1
 
-**Featured report:** [Read the illustrated, evidence-led case study](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/README.md) — 14 annotated, redacted screenshots embedded in the analysis. [Download the 10-page PDF](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/report.pdf) · [Evidence register](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/evidence/).
+**Featured report:** [Read the illustrated, evidence-led case study](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/README.md) — 20 contextual screenshots across 17 numbered assessment checkpoints. [Download the 13-page PDF](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/report.pdf) · [Evidence register](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/evidence/).
 
 ## Offensive security focus
 
