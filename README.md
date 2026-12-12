@@ -9,8 +9,9 @@ An offensive web security and application security training portfolio built arou
 | Category | Lab | Level | Status | Evidence |
 |---|---|---|---|---|
 | [Web cache deception](web-cache-deception/) | [Exploiting path mapping for web cache deception](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/) | Apprentice | **Solved** · 9 Dec 2026 | [Evidence register](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/evidence/) |
+| [Web cache deception](web-cache-deception/) | [Exploiting path delimiters for web cache deception](web-cache-deception/exploiting-path-delimiters-for-web-cache-deception/) | Practitioner | **Solved** · 12 Dec 2026 | [Evidence register](web-cache-deception/exploiting-path-delimiters-for-web-cache-deception/evidence/) |
 
-**Documented labs:** 1 · **Verified solved:** 1
+**Documented labs:** 2 · **Verified solved:** 2
 
 **Featured report:** [Read the illustrated, evidence-led case study](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/README.md) — 20 contextual screenshots across 17 numbered assessment checkpoints. [Download the 13-page PDF](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/report.pdf) · [Evidence register](web-cache-deception/exploiting-path-mapping-for-web-cache-deception/evidence/).
 
